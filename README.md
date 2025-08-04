@@ -1,54 +1,42 @@
-# Codeagent Crew
+# 🧠 Python Writing AI Agent 
 
-Welcome to the Codeagent Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+**Python Writing AI Agent** is an AI-powered agent built with [CrewAI](https://docs.crewai.com/) that autonomously plans, writes, and tests Python code based on a user-defined assignment.
 
-## Installation
+---
 
-Ensure you have Python >=3.10 <3.14 installed on your system. This project uses [UV](https://docs.astral.sh/uv/) for dependency management and package handling, offering a seamless setup and execution experience.
+## 🚀 Features
 
-First, if you haven't already, install uv:
+- 🤖 **Autonomous Coding**: Plans the approach, writes Python code, executes it, and reviews the output.
+- 🧼 **Clean Code**: Follows Python best practices for maintainable and readable code.
+- 📄 **Result Export**: Outputs both code and execution result to a file.
+
+---
+
+## 🛠️ How It Works
+
+1. You define a Python coding assignment (via `assignment` variable).
+2. The `coder` agent:
+   - Plans the solution
+   - Writes the code
+   - Executes and reviews it
+3. The result is saved in `code_output.txt`.
+
+---
+
+- [Python 3.11+](https://www.python.org/downloads/)
+- [`uv`](https://github.com/astral-sh/uv) (fast dependency manager)  
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) (required for CrewAI safe code execution)
+
+---
+
+## 📦 Installation
 
 ```bash
-pip install uv
+uv sync
 ```
 
-Next, navigate to your project directory and install the dependencies:
-
-(Optional) Lock the dependencies and install them by using the CLI command:
-```bash
-crewai install
-```
-### Customizing
-
-**Add your `OPENAI_API_KEY` into the `.env` file**
-
-- Modify `src/codeagent/config/agents.yaml` to define your agents
-- Modify `src/codeagent/config/tasks.yaml` to define your tasks
-- Modify `src/codeagent/crew.py` to add your own logic, tools and specific args
-- Modify `src/codeagent/main.py` to add custom inputs for your agents and tasks
-
-## Running the Project
-
-To kickstart your crew of AI agents and begin task execution, run this from the root folder of your project:
+## 🧪 Example Usage
 
 ```bash
-$ crewai run
+crewai run
 ```
-
-This command initializes the codeAgent Crew, assembling the agents and assigning them tasks as defined in your configuration.
-
-This example, unmodified, will run the create a `report.md` file with the output of a research on LLMs in the root folder.
-
-## Understanding Your Crew
-
-The codeAgent Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
-
-## Support
-
-For support, questions, or feedback regarding the Codeagent Crew or crewAI.
-- Visit our [documentation](https://docs.crewai.com)
-- Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
-- [Join our Discord](https://discord.com/invite/X4JWnZnxPb)
-- [Chat with our docs](https://chatg.pt/DWjSBZn)
-
-Let's create wonders together with the power and simplicity of crewAI.

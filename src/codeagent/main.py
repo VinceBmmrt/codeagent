@@ -13,12 +13,16 @@ def run():
     """
     Run the crew.
     """
+
+    assignment = "Write a Python program to calculate the first 10.000 terms of this series, multiplying the total by 4: 1 - 1/3 + 1/5 - 1/7 + ..."
+
     inputs = {
-        'assignment': 'Write a Python script that fetches the current weather for a given city.',
+        "assignment": assignment,
     }
     
     try:
-        Codeagent().crew().kickoff(inputs=inputs)
+       result = Codeagent().crew().kickoff(inputs=inputs)
+       print(f"Result: {result.raw}")
     except Exception as e:
         raise Exception(f"An error occurred while running the crew: {e}")
 
